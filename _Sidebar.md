@@ -1,5 +1,5 @@
-# Notes de Cours
+**[Notes de Cours](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/)**
 
 ## BSE
 ## POO
-* [Conventions en Java](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/POO/Conventions.md)
+* [Conventions en Java](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/POO-Conventions.md)
