@@ -1,7 +1,7 @@
 | Module | Programmation Orientée Objet - POO |
 |:------:|------------------------------------|
 | Auteur | Charles ARBAUD                     |
-| Data   | 28/11/2023                         |
+| Date   | 28/11/2023                         |
 
 Le Java est un langague <u>**fortement conventionné**</u>. Cela signifie que les développeurs (vous) <u>doivent</u> suivre un ensemble de règles qui peuvent être définies par une convention commune, par une convention d'entreprise ou même par une convention personnelle.
 

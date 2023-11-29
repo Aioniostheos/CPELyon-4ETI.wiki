@@ -3,4 +3,5 @@
 
 ### BSE
 ### POO
-* [Conventions en Java](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Conventions-en-Java)
+1. [Conventions en Java](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Conventions-en-Java)
+1. [Variables](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java)
