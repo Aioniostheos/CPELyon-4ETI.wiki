@@ -1,7 +1,7 @@
 | Module | Programmation Orientée Objet - POO |
 |:------:|------------------------------------|
 | Auteur | Charles ARBAUD                     |
-| Date   | 28/11/2023                         |
+| Date   | 29/11/2023                         |
 
 Les variables sont des champs possédant un type (e.g.: `String`) et une valeur. Cela permet de sauvegarder une valeur afin des la réutiliser ultérieurement.
 
@@ -16,7 +16,7 @@ Les variables globales (définies globalement) sont accessibles dans l'ensemble 
 [accessibilité] [membre] <type> <nom> = <valeur>;
 ```
 Nous pouvons remarquer que la définition d'une variable nécessite la présence d'un type, du nom de la variable et d'une valeur.
-Il est également possible de préciser un [modificateur d'accessibilité](#modificateurs-daccessibilité) et un [modificateur de membre](link).
+Il est également possible de préciser un [modificateur d'accessibilité](#modificateurs-daccessibilité) et un [modificateur de membre](#modificateurs-de-membre).
 
 Ainsi pour définir un entier nommée "index" et initialisée à 0, nous pouvons utiliser le code :
 ```Java
@@ -29,7 +29,7 @@ Les variables locales (définies localement) ne sont accessibles que dans l'espa
 ```
 <type> <nom> = <valeur>;
 ```
-La définition est similaire à celle d'une variable globale. Toutefois, il n'est pas possible d'ajouter un [modificateur d'accessibilité](#modificateurs-daccessibilité) ou un [modificateur de membre](link).
+La définition est similaire à celle d'une variable globale. Toutefois, il n'est pas possible d'ajouter un [modificateur d'accessibilité](#modificateurs-daccessibilité) ou un [modificateur de membre](#modificateurs-de-membre).
 
 
 
@@ -39,7 +39,7 @@ Pour définir une variable comme constante, nous pouvons utiliser le mot-clé `f
 * La valeur de la variable doit être définie au moment de la création de la variable.
 
 > ## Remarque :
-> Les variables dynamiques (voir [`dynamic`](link)) constantes peuvent être définies dans le constructeur. Cela permet de définir une valeur constante dépendant d'un paramètre propre à l'instance.
+> Les variables dynamiques (voir [`dynamic`](#dynamic-par-défaut)) constantes peuvent être définies dans le constructeur. Cela permet de définir une valeur constante dépendant d'un paramètre propre à l'instance.
 
 Ainsi pour définir un entier constant "build", nous pouvons écrire :
 ```Java
@@ -73,3 +73,16 @@ Le mot-clé `private` signale qu'un champ ne doit pas être accessible en dehors
 > Le Java étant un langage orienté objet, les classes internes sont considérés comme des attributs de la classe. Elles ont donc accès aux attributs marqués privés.
 >> ## Attention :
 >> Cela n'est pas réciproque : un attribut privé d'une classe interne n'est pas accessible dans la classe principale.
+
+
+
+# Modificateurs de Membre
+Les modificateurs de membre permettent de distinguer les champs statiques des champs dynamiques.
+
+## `static`
+Un champ statique est un champ lié à la classe, il ne varie pas selon les instances. Cela permet de conserver une valeur pouvant variée (i.e.: non constante) qui reste identique pour toutes les instances.
+
+Cette propriété permet de généner des identifiants uniques pour chaque instance. Toutefois, si un champ `isAlive`, permettant de déterminer si une entité est en vie, était statique, toutes les entités mourraient simultanéement.
+
+## `dynamic` (par défaut)
+Les champs non statiques (sans le mot-clé `static`) sont dynamiques. Cela signifie qu'ils sont liés à l'instance et peut donc varier pour chaque instance de la classe.
