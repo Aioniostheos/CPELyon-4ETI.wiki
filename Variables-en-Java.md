@@ -11,7 +11,7 @@ Les variables sont des champs possédant un type (e.g.: `String`) et une valeur.
 
 
 # Variables Globales
-Les variables globales (définies globalement) sont accessibles dans l'ensemble de la classe. Elles sont écritent à l'extérieur des méthodes et respectent la structure suivante :
+Les variables globales (définies globalement) sont accessibles dans l'ensemble de la classe. Elles sont écrites à l'extérieur des méthodes et respectent la structure suivante :
 ```
 [accessibilité] [membre] <type> <nom> = <valeur>;
 ```
@@ -25,7 +25,7 @@ int index = 0;
 
 
 # Variables Locales
-Les variables locales (définies localement) ne sont accessibles que dans l'espace dans lequel elles ont été définies. Elles sont écritent à l'intérieur d'un bloc, qu'il s'agisse d'une méthode, . Afin de définir une variable locale, nous utilisons la structure :
+Les variables locales (définies localement) ne sont accessibles que dans l'espace dans lequel elles ont été définies. Elles sont écrites à l'intérieur d'un bloc (méthode, `if-else`, `while`, ...). Afin de définir une variable locale, nous utilisons la structure :
 ```
 <type> <nom> = <valeur>;
 ```
