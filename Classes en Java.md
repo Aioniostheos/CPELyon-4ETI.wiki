@@ -15,12 +15,12 @@ Une classe contient trois types d'éléments :
 
 
 ## Propriétés
-Les propriétés sont des **variables globales**, statiques ou dynamiques, constants ou non, liées à la classe (et/ou à ses instances, voir les [modificateurs de membre](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java#modificateurs-de-membre)).
+Les propriétés sont des **variables globales**, statiques ou dynamiques, constantes ou non, liées à la classe (et/ou à ses instances, voir les [modificateurs de membre](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java#modificateurs-de-membre)).
 
 > ## Bonne Pratique : Encapsulation
 > Il est préférable de commencer par créer des propriétés privées et d'ajouter des [accesseurs](#accesseurs) et des [mutateurs](#mutateurs) à mesure du besoin.
 >
-> Toutefois, si une sous-classe nécessite d'accéder pleinement une propriété, il peut être intéressant de favoriser une propriété protégée à un accesseur et un mutateur protégés.
+> Toutefois, si une sous-classe nécessite d'accéder pleinement à une propriété, il peut être intéressant de favoriser une propriété protégée à un accesseur et un mutateur protégés.
 
 
 ## Méthodes
@@ -32,12 +32,12 @@ Une méthode doit être définie en utilisant la structure :
 ```
 Nous pouvons y retrouver les [modificateurs d'accessibilité](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java#modificateurs-daccessibilite) et les [modificateurs de membre](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java#modificateurs-de-membre) mais également le type de retour (pouvant être un type construit ou primitif) et le nom de la méthode.
 
-Les arguments de la méthode doivent être définies en utilisant un type et un nom d'arguments.
+Les arguments de la méthode doivent être définis en utilisant un type et un nom d'argument.
 
 > ## Attention :
-> En Java, les variables locales et globales sont enregistrées séparemment. Ainsi, il est possible d'utiliser un argument ayant le même nom qu'une propriété. Il suffira d'indiquer au compilateur quel variable utiliser en utilisant `<NomDeLaClasse>.<nomDeLaPropriete>` si la propriété est statique ou `this.<nomDeLaPropriete>` si elle est dynamique.
+> En Java, les variables locales et globales sont enregistrées séparemment. Ainsi, il est possible d'utiliser un argument ayant le même nom qu'une propriété. Il suffira d'indiquer au compilateur quelle variable utiliser en utilisant `<NomDeLaClasse>.<nomDeLaPropriete>` si la propriété est statique ou `this.<nomDeLaPropriete>` si elle est dynamique.
 >
-> De même, deux méthodes ne sont identiques que si leurs signatures sont égales. Cela signifie que le nom et lest types d'arguments doivent être identiques. Le compilateur ne fera ainsi pas de distinction entre `maFonction(int a, int b)` et `maFonction(int b, int a)` mais considèrera comme différent les fonctions `maFonction(int a, String s)` et `maFonction(String s, int a)`. Ceci est un point clé de la [surcharge](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Surcharge-en-Java).
+> De même, deux méthodes ne sont identiques que si leurs signatures sont égales. Cela signifie que le nom et les types d'arguments doivent être identiques. Le compilateur ne fera ainsi pas de distinction entre `maFonction(int a, int b)` et `maFonction(int b, int a)` mais considèrera comme différent les fonctions `maFonction(int a, String s)` et `maFonction(String s, int a)`. Ceci est un point clé de la [surcharge](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Surcharge-en-Java).
 
 > ## Méthode Particulière :
 > Il existe une méthode particulière en Java, il s'agit du point d'exécution d'un programme : le `main`. Il est définit par :
@@ -63,7 +63,7 @@ Les constructeurs sont des méthodes particulières n'ayant pas de type de retou
 
 
 # `this`
-En Java, le mot-clé `this` n'est utilisée qu'au sein des méthodes d'une classe. Il sert à indiquer au compilateur qu'on souhaite accéder à l'instance **actuelle**.
+En Java, le mot-clé `this` n'est utilisé qu'au sein des méthodes d'une classe. Il sert à indiquer au compilateur qu'on souhaite accéder à l'instance **actuelle**.
 
 Ce mot-clé permet ainsi d'appeler les propriétés et méthodes de l'instance en faisant :
 ```
@@ -78,14 +78,14 @@ this.<nomDuChamp>
 
 
 # Accesseurs et Mutateurs
-Contrairement à un accès direct à la propriété, l'utilisation d'accesseurs et de mutateurs permet d'ajouter des sécurité dans l'accès aux propriétés (e.g.: récupérer la valeur d'une propriété et la dissocier de sa référence ; une propriété ne pouvant qu'augmenter)
+Contrairement à un accès direct à la propriété, l'utilisation d'accesseurs et de mutateurs permet d'ajouter des sécurités dans l'accès aux propriétés (e.g.: récupérer la valeur d'une propriété et la dissocier de sa référence ; une propriété ne pouvant qu'augmenter ; ...)
 
 ## Accesseurs
-Les accesseurs ou "getters" donnent accès à une propriété. Cet accès se fait en lecture seule. Cela permet à un élément extérieur à la classe de récupérer ("get") la valeur de la propriété.
+Les accesseurs, ou "getters", donnent accès à une propriété. Cet accès se fait en lecture seule. Cela permet à un élément extérieur à la classe de récupérer ("get") la valeur de la propriété.
 
 
 ## Mutateurs
-Les mutateurs ou "setters" permettent à un élément extérieur à la classe de modifier ("set") la valeur de la propriété. Il s'agit d'un accès en écriture seule.
+Les mutateurs, ou "setters", permettent à un élément extérieur à la classe de modifier ("set") la valeur de la propriété. Il s'agit d'un accès en écriture seule.
 
 
 

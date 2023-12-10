@@ -3,7 +3,7 @@
 | Auteur | Charles ARBAUD                     |
 | Date   | 29/11/2023                         |
 
-Les variables sont des champs possédant un type (e.g.: `String`) et une valeur. Cela permet de sauvegarder une valeur afin des la réutiliser ultérieurement.
+Les variables sont des champs possédant un type (e.g.: `String`) et une valeur. Cela permet de sauvegarder une valeur afin de la réutiliser ultérieurement.
 
 > ## Attention :
 > En Java, on distingue deux familles de types : les types primitifs (e.g.: `int`) et les types construits, héritant de la classe `Object`. Les différences entre ces deux familles ne seront pas abordées dans ce point de cours.
@@ -18,7 +18,7 @@ Les variables globales (définies globalement) sont accessibles dans l'ensemble 
 Nous pouvons remarquer que la définition d'une variable nécessite la présence d'un type, du nom de la variable et d'une valeur.
 Il est également possible de préciser un [modificateur d'accessibilité](#modificateurs-daccessibilité) et un [modificateur de membre](#modificateurs-de-membre).
 
-Ainsi pour définir un entier nommée "index" et initialisée à 0, nous pouvons utiliser le code :
+Ainsi pour définir un entier nommé "index" et initialisé à 0, nous pouvons utiliser le code :
 ```Java
 int index = 0;
 ```
@@ -49,7 +49,7 @@ final int build = 123;
 
 
 # Modificateurs d'accessibilité
-Les modificateurs d'accessibilité sont des mots-clés permettant de définir l'accessibilité (et la visibilité) des champs. Pour vous aidez à comprendre cette partie, vous pouvez trouver un code source minimal [ici](https://github.com/Aioniostheos/CPELyon_4ETI/tree/POO/modificateurs).
+Les modificateurs d'accessibilité sont des mots-clés permettant de définir l'accessibilité (et la visibilité) des champs. Pour vous aider à comprendre cette partie, vous pouvez trouver un code source minimal [ici](https://github.com/Aioniostheos/CPELyon_4ETI/tree/POO/modificateurs).
 
 ## `public`
 Le mot-clé `public` signale qu'un champ est rendu public. Cela signifie que le champ est accessible depuis l'ensemble du projet.
@@ -59,7 +59,7 @@ Le mot-clé `public` signale qu'un champ est rendu public. Cela signifie que le 
 
 
 ## `protected`
-Lorsqu'un champ est protégée (mot-clé `protected`), il n'est accessible que depuis le paquet où il a été définie et depuis les classes héritant de celle où le champ est défini.
+Lorsqu'un champ est protégé (mot-clé `protected`), il n'est accessible que depuis le paquet où il a été défini et depuis les classes héritant de celle où le champ est défini.
 
 
 ## `package-private` (par défaut)
@@ -70,7 +70,7 @@ Si on ne spécifie pas de mot-clé, le champ est considéré comme privé au paq
 Le mot-clé `private` signale qu'un champ ne doit pas être accessible en dehors de la classe.
 
 > ## Remarque :
-> Le Java étant un langage orienté objet, les classes internes sont considérés comme des attributs de la classe. Elles ont donc accès aux attributs marqués privés.
+> Le Java étant un langage orienté objet, les classes internes sont considérées comme des attributs de la classe. Elles ont donc accès aux attributs marqués privés.
 >> ## Attention :
 >> Cela n'est pas réciproque : un attribut privé d'une classe interne n'est pas accessible dans la classe principale.
 
@@ -80,9 +80,9 @@ Le mot-clé `private` signale qu'un champ ne doit pas être accessible en dehors
 Les modificateurs de membre permettent de distinguer les champs statiques des champs dynamiques.
 
 ## `static`
-Un champ statique est un champ lié à la classe, il ne varie pas selon les instances. Cela permet de conserver une valeur pouvant variée (i.e.: non constante) qui reste identique pour toutes les instances.
+Un champ statique est un champ lié à la classe, il ne varie pas selon les instances. Cela permet de conserver une valeur pouvant varier (i.e.: non constante) qui reste identique pour toutes les instances.
 
-Cette propriété permet de généner des identifiants uniques pour chaque instance. Toutefois, si un champ `isAlive`, permettant de déterminer si une entité est en vie, était statique, toutes les entités mourraient simultanéement.
+Cette propriété permet de généner des identifiants uniques pour chaque instance. Toutefois, si un champ `isAlive`, permettant de déterminer si une entité est en vie, était statique, toutes les entités mourraient simultanément.
 
 ## `dynamic` (par défaut)
-Les champs non statiques (sans le mot-clé `static`) sont dynamiques. Cela signifie qu'ils sont liés à l'instance et peut donc varier pour chaque instance de la classe.
+Les champs non statiques (sans le mot-clé `static`) sont dynamiques. Cela signifie qu'ils sont liés à l'instance et peuvent donc varier pour chaque instance de la classe.

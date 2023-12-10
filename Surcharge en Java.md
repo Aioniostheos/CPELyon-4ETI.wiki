@@ -32,12 +32,12 @@ Le nom des paramètres n'est donc pas utilisé pour différencier deux méthodes
 void maFonction(int a, int b) { ... }
 void maFonction(int b, int a) { ... }
 ```
-Ces deux fonctions sont condsidérées comme identiques par le constructeur.
+Ces deux fonctions sont considérées  identiques par le constructeur.
 
 
 
 # Surcharge :
-La surcharge consiste à créer plusieurs méthodes similaires utilisant des paramètres différents. Il est important de noter qu'il ne s'agit pas de copier un segment de code mais d'appeler la méthode complète avec des valeurs de paramètre par défaut.
+La surcharge consiste à créer plusieurs méthodes similaires utilisant des paramètres différents. Il est important de noter qu'il ne s'agit pas de copier un segment de code mais d'appeler la méthode complète avec des valeurs de paramètres par défaut.
 
 Le code suivant illuste une implémentation de la surcharge :
 ```Java
@@ -60,7 +60,7 @@ int maFonction(int arg1) {
 > De même, il n'est pas nécessaire que les surcharges de la méthode aient le même nom. Cela est toutefois plus simple pour la compréhension du code.
 
 > ## Bonne Pratique :
-> Similairement, les surcharges n'ont pas besoin d'avoir les mêmes valeurs par défaut. Il est toutefois important de préciser, dans la documentation (voir [JavaDoc](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)) les valeurs par défaut prisent et l'éventuel raisonnement lié.
+> Similairement, les surcharges n'ont pas besoin d'avoir les mêmes valeurs par défaut. Il est toutefois important de préciser, dans la documentation (voir [JavaDoc](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)) les valeurs par défaut prises et l'éventuel raisonnement lié.
 
 
 ## Constructeurs par Défaut
