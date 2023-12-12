@@ -6,7 +6,7 @@
 
 
 # Paramètres par Défaut
-En Java, il existe deux concepts permettant d'avoir des paramètres par défaut dans une méthode :
+En Java, il existe deux concepts permettant d'avoir des paramètres par défaut dans une méthode :
 * le concept de **surcharge** ;
 * le type `Optional<T>` introduit depuis Java SE 8 ;
 
@@ -36,7 +36,7 @@ Ces deux fonctions sont considérées  identiques par le constructeur.
 
 
 
-# Surcharge :
+# Surcharge :
 La surcharge consiste à créer plusieurs méthodes similaires utilisant des paramètres différents. Il est important de noter qu'il ne s'agit pas de copier un segment de code mais d'appeler la méthode complète avec des valeurs de paramètres par défaut.
 
 Le code suivant illuste une implémentation de la surcharge :
