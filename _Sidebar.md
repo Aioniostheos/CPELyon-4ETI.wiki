@@ -7,3 +7,6 @@
 1. [Variables](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java)
 1. [Classes](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Classes-en-Java)
 1. [Surcharge](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Surcharge-en-Java)
+1. [Interfaces](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Interfaces-en-Java)
+1. [Transtypage](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Transtypage-en-Java)
+1. [Abstraction](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Abstraction-en-Java)
