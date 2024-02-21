@@ -14,7 +14,7 @@ Afin de pallier à ce problème, il faut utiliser les interfaces. En effet, une 
 La création d'une interface est similaire à celle d'une classe. Il suffit d'utiliser le mot-clé `interface`.
 
 > ## Bonne Pratique : Polymorphisme
-> Une interface n'est pas conçue pour définir précisemment un comportement mais davantage un concept de comportement. Il n'est donc pas recommandé d'implémenter les méthodes à l'intérieur de l'interface (via le mot-clé `default`) mais d'utiliser des [méthodes abstraites](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Abstraction-en-Java#methodes-abstraites).
+> Une interface n'est pas conçue pour définir précisemment un comportement mais davantage un concept de comportement. Il n'est donc pas recommandé d'implémenter les méthodes à l'intérieur de l'interface (via le mot-clé `default`) mais d'utiliser des [méthodes abstraites](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Abstraction-en-Java#methodes-abstraites).
 >
 > Si vous souhaitez toutefois insister sur une méthode particulière (e.g.: vérification à faire, conditions d'exécutions,...), il est possible de le préciser dans la documentation.
 
@@ -36,4 +36,4 @@ Ce segment de code signifie que la classe `Cat` implémente l'interface `Living`
 > ```
 
 ## `@Override`
-Il est possible de modifier le comportement d'une classe par rapport à l'interface en utilisant l'annotation `@Override`. Cette annotation est la même que [celle](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Classes-en-Java#override) utilisée pour l'héritage de classe.
+Il est possible de modifier le comportement d'une classe par rapport à l'interface en utilisant l'annotation `@Override`. Cette annotation est la même que [celle](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Classes-en-Java#override) utilisée pour l'héritage de classe.

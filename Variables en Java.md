@@ -49,7 +49,7 @@ final int build = 123;
 
 
 # Modificateurs d'accessibilité
-Les modificateurs d'accessibilité sont des mots-clés permettant de définir l'accessibilité (et la visibilité) des champs. Pour vous aider à comprendre cette partie, vous pouvez trouver un code source minimal [ici](https://github.com/Aioniostheos/CPELyon_4ETI/tree/POO/modificateurs).
+Les modificateurs d'accessibilité sont des mots-clés permettant de définir l'accessibilité (et la visibilité) des champs. Pour vous aider à comprendre cette partie, vous pouvez trouver un code source minimal [ici](https://github.com/Aioniostheos/CPELyon-4ETI/tree/POO/modificateurs).
 
 ## `public`
 Le mot-clé `public` signale qu'un champ est rendu public. Cela signifie que le champ est accessible depuis l'ensemble du projet.

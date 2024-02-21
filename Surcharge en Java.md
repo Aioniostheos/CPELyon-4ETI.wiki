@@ -69,7 +69,7 @@ Le concept de surcharge permet également de construire plusieurs constructeurs 
 Lorsqu'un constructeur n'a pas de paramètre, il est appelé constructeur par défaut. Si vous ne spécifiez pas de constructeur dans la classe fille, c'est ce constructeur qui sera utilisé.
 
 > ## Attention :
-> Si vous avez correctement suivi le point de cours [précedent](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Classes-en-Java), vous aurez compris qu'il n'est pas possible d'appliquer tel quel le principe de surcharge pour les constructeurs.
+> Si vous avez correctement suivi le point de cours [précedent](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Classes-en-Java), vous aurez compris qu'il n'est pas possible d'appliquer tel quel le principe de surcharge pour les constructeurs.
 
 En effet, les constructeurs n'ayant pas de type de retour, le code ci-dessous ne fonctionnera pas :
 ```Java

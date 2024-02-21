@@ -3,7 +3,7 @@
 | Auteur | Charles ARBAUD                     |
 | Data   | 12/12/2023                         |
 
-Lorsque vous créez une instance de classe en Java, celle-ci possède un type connu par le compilateur (i.e.: la classe de l'instance). Les propriétés et méthodes [accessibles](https://github.com/Aioniostheos/CPELyon_4ETI/blob/main/POO/Modificateurs.md#modificateurs-daccessibilité) de la classe et de sa (ses) super-classe(s) sont utilisables par l'instance.
+Lorsque vous créez une instance de classe en Java, celle-ci possède un type connu par le compilateur (i.e.: la classe de l'instance). Les propriétés et méthodes [accessibles](https://github.com/Aioniostheos/CPELyon-4ETI/blob/main/POO/Modificateurs.md#modificateurs-daccessibilité) de la classe et de sa (ses) super-classe(s) sont utilisables par l'instance.
 
 Cependant, il peut être nécessaire d'utiliser un type plus générique lors de la création de l'instance (e.g.: `Object`). Les propriétés et méthodes de la classe ne sont alors plus accessibles : ces éléments n'existent pas dans la super-classe.
 

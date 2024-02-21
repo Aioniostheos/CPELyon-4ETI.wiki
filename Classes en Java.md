@@ -15,7 +15,7 @@ Une classe contient trois types d'éléments :
 
 
 ## Propriétés
-Les propriétés sont des **variables globales**, statiques ou dynamiques, constantes ou non, liées à la classe (et/ou à ses instances, voir les [modificateurs de membre](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java#modificateurs-de-membre)).
+Les propriétés sont des **variables globales**, statiques ou dynamiques, constantes ou non, liées à la classe (et/ou à ses instances, voir les [modificateurs de membre](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Variables-en-Java#modificateurs-de-membre)).
 
 > ## Bonne Pratique : Encapsulation
 > Il est préférable de commencer par créer des propriétés privées et d'ajouter des [accesseurs](#accesseurs) et des [mutateurs](#mutateurs) à mesure du besoin.
@@ -30,14 +30,14 @@ Une méthode doit être définie en utilisant la structure :
 ```
 [accessibilité] [membre] <type> <nom>([arguments]) { ... }
 ```
-Nous pouvons y retrouver les [modificateurs d'accessibilité](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java#modificateurs-daccessibilite) et les [modificateurs de membre](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Variables-en-Java#modificateurs-de-membre) mais également le type de retour (pouvant être un type construit ou primitif) et le nom de la méthode.
+Nous pouvons y retrouver les [modificateurs d'accessibilité](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Variables-en-Java#modificateurs-daccessibilite) et les [modificateurs de membre](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Variables-en-Java#modificateurs-de-membre) mais également le type de retour (pouvant être un type construit ou primitif) et le nom de la méthode.
 
 Les arguments de la méthode doivent être définis en utilisant un type et un nom d'argument.
 
 > ## Attention :
 > En Java, les variables locales et globales sont enregistrées séparemment. Ainsi, il est possible d'utiliser un argument ayant le même nom qu'une propriété. Il suffira d'indiquer au compilateur quelle variable utiliser en utilisant `<NomDeLaClasse>.<nomDeLaPropriete>` si la propriété est statique ou `this.<nomDeLaPropriete>` si elle est dynamique.
 >
-> De même, deux méthodes ne sont identiques que si leurs signatures sont égales. Cela signifie que le nom et les types d'arguments doivent être identiques. Le compilateur ne fera ainsi pas de distinction entre `maFonction(int a, int b)` et `maFonction(int b, int a)` mais considèrera comme différent les fonctions `maFonction(int a, String s)` et `maFonction(String s, int a)`. Ceci est un point clé de la [surcharge](https://github.com/Aioniostheos/CPELyon_4ETI/wiki/Surcharge-en-Java).
+> De même, deux méthodes ne sont identiques que si leurs signatures sont égales. Cela signifie que le nom et les types d'arguments doivent être identiques. Le compilateur ne fera ainsi pas de distinction entre `maFonction(int a, int b)` et `maFonction(int b, int a)` mais considèrera comme différent les fonctions `maFonction(int a, String s)` et `maFonction(String s, int a)`. Ceci est un point clé de la [surcharge](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Surcharge-en-Java).
 
 > ## Méthode Particulière :
 > Il existe une méthode particulière en Java, il s'agit du point d'exécution d'un programme : le `main`. Il est définit par :
