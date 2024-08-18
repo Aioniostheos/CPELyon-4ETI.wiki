@@ -1,7 +1,7 @@
 | Module | Programmation Orientée Objet - POO |
 |:------:|------------------------------------|
 | Auteur | Charles ARBAUD                     |
-| Data   | 05/12/2023                         |
+| Date   | 05/12/2023                         |
 
 En Java, il est possible de créer des classes personnalisées grâce au mot-clé `class`.
 

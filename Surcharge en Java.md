@@ -1,7 +1,7 @@
 | Module | Programmation Orientée Objet - POO |
 |:------:|------------------------------------|
 | Auteur | Charles ARBAUD                     |
-| Data   | 09/12/2023                         |
+| Date   | 09/12/2023                         |
 
 
 

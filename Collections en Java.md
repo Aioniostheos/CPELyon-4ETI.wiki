@@ -1,7 +1,7 @@
 | Module | Programmation Orientée Objet - POO |
 |:------:|------------------------------------|
 | Auteur | Charles ARBAUD                     |
-| Data   | 21/02/2024                         |
+| Date   | 21/02/2024                         |
 
 En Java, on distingue trois familles de collections : les [listes](#list), les [ensembles](#set) et les [dictionnaires](#map). Bien que leur fonctionnements soient différents, il est important de comprendre la structure des librairies Java contenant ces collections.
 

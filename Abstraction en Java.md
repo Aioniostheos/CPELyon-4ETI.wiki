@@ -1,7 +1,7 @@
 | Module | Programmation Orientée Objet - POO |
 |:------:|------------------------------------|
 | Auteur | Charles ARBAUD                     |
-| Data   | 12/12/2023                         |
+| Date   | 12/12/2023                         |
 
 Dans un contexte d'héritage entre plusieurs classes, si vous souhaitez définir un comportement commun à plusieurs classes possédant des variations propres à chacunes d'entre elles, il est nécessaire de passer par des méthodes abstraites.
 

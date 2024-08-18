@@ -1,7 +1,7 @@
 | Module | Programmation Orientée Objet - POO |
 |:------:|------------------------------------|
 | Auteur | Charles ARBAUD                     |
-| Data   | 12/12/2023                         |
+| Date   | 12/12/2023                         |
 
 En Java, il est possible de définir des comportements au sein des classes via les méthodes.
 
