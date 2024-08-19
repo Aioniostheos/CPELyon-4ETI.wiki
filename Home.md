@@ -1,6 +1,6 @@
 # Notes de Cours
 
-## Programmation Orientée Objet - POO
+## Programmation Orientée Objet (POO)
 1. [Conventions en Java](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Conventions-en-Java)
 1. [Variables](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Variables-en-Java)
 1. [Classes](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Classes-en-Java)
@@ -12,7 +12,7 @@
 
 ## Module Semi-Optionnel : Informatique Quantique
 
-*Les parties suivantes correspondent à des prises de notes issues du cours de Bruno FEDRICI pour le MSO Informatique Quantique. Celles-ci n'ont pas été vérifiées et peuvent présenter des erreurs.*
+*Les parties suivantes correspondent à des prises de notes personnelles issues du cours de Bruno FEDRICI pour le MSO Informatique Quantique. Celles-ci n'ont pas été vérifiées et peuvent présenter des erreurs.*
 
 1. Introduction
     1. [Complexité Algorithmique](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Informatique-Quantique-‐-Complexité-Algorithmique)
