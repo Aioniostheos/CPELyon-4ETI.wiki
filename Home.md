@@ -15,6 +15,6 @@
 *Les parties suivantes correspondent à des prises de notes issues du cours de Bruno FEDRICI pour le MSO Informatique Quantique. Celles-ci n'ont pas été vérifiées et peuvent présenter des erreurs.*
 
 1. Introduction
-    1. [Complexité Algorithmique](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Informatique-Quantique---Complexité-Algorithmique)
-    1. [Qubits](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Informatique-Quantique---Qubits)
-    1. [Notations de Dirac](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Informatique-Quantique---Notations-de-Dirac)
+    1. [Complexité Algorithmique](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Informatique-Quantique-‐-Complexité-Algorithmique)
+    1. [Qubits](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Informatique-Quantique-‐-Qubits)
+    1. [Notations de Dirac](https://github.com/Aioniostheos/CPELyon-4ETI/wiki/Informatique-Quantique-‐-Notations-de-Dirac)
