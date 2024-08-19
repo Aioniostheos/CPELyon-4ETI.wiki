@@ -1,4 +1,4 @@
-| Module | Module Semi-Optionel - Informatique Quantique      |
+| Module | MSO - Informatique Quantique                       |
 |:------:|----------------------------------------------------|
 | Auteur | Charles ARBAUD, à partir du cours de Bruno FEDRICI |
 | Date   | 18/08/2024                                         |
